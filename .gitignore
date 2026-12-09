@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+KboOpenData_0568_2026_12_08_Full/
+KboOpenData_0568_2026_12_08_Full.zip
+
